@@ -21,10 +21,13 @@ Right click and save image as..
 | ![Razer4](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/razer4.png?raw=true) | ![Razer5](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/razer5.png?raw=true) | ![Razer6](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/razer6.png?raw=true) |
 | ![Razer Vice City](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/razer-vicecity.png?raw=true) |   |   |
 
-| OpenRGB | Thermaltake | Corsair |
+| OpenRGB | OpenRGB | Thermaltake |
 | ------------- | ------------- | ------------- |
-| ![OpenRGB1](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/openrgb.png?raw=true) | ![Thermaltake1](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/tt1.png?raw=true) | ![Corsair1](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/corsair1.png?raw=true) |
-| ![OpenRGB2](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/openrgb2.png?raw=true) |   |   |
+| ![OpenRGB1](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/openrgb.png?raw=true) | ![OpenRGB2](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/openrgb2.png?raw=true) | ![Thermaltake1](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/tt1.png?raw=true) |
+
+| Legion | Legion | Corsair |
+| ------------- | ------------- | ------------- |
+| ![Legion1](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/legion1.png?raw=true) | ![Legion2](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/legion2.png?raw=true) | ![Corsair1](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/corsair1.png?raw=true) |
 
 | Car | Car | Car |
 | ------------- | ------------- | ------------- |
@@ -42,7 +45,8 @@ Right click and save image as..
 | ![Other21](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/other21.png?raw=true) | ![Other22](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/other22.png?raw=true) | ![Other24](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/other24.png?raw=true) |
 | ![Other25](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/other25.png?raw=true) | ![Other26](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/other26.png?raw=true) | ![Other27](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/other27.png?raw=true) |
 | ![Other29](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/other29.png?raw=true) | ![Other30](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/other30.png?raw=true) | ![Other31](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/other31.png?raw=true) |
-| ![Other32](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/other32.png?raw=true) |   |   |
+| ![Other32](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/other32.png?raw=true) | ![Other33](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/other33.png?raw=true) | ![Other34](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/other34.png?raw=true) |
+| ![Other35](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/other35.png?raw=true) |   |   |
 
 | Other 21:9 | Other 21:9 |
 | ------------- | ------------- |
