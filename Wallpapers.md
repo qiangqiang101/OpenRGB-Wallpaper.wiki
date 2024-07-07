@@ -3,12 +3,12 @@ Right click and save image as..
 | Aorus | Aorus | Aorus |
 | ------------- | ------------- | ------------- |
 | ![Aorus1](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/aorus1.png?raw=true) | ![Aorus2](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/aorus2.png?raw=true) | ![Aorus3](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/aorus3.png?raw=true) |
-| ![Aorus4](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/aorus4.png?raw=true) | ![Aorus5](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/aorus5.png?raw=true) | ![Aorus6](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/aorus6.png?raw=true) |
+| ![Aorus4](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/aorus4.png?raw=true) | ![Aorus5](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/aorus5.png?raw=true) | ![Aorus6](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/aorus6.png?raw=true) | ![Aorus7](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/aorus7.png?raw=true) | ![Aorus8](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/aorus8.png?raw=true) |   |
 
 | MSI | MSI | MSI |
 | ------------- | ------------- | ------------- |
 | ![Msi1](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/msi1.png?raw=true) | ![Msi2](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/msi2.png?raw=true) | ![Msi3](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/msi3.png?raw=true) |
-| ![Msi4](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/msi4.png?raw=true) | ![Msi5](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/msi5.png?raw=true) | ![Msi6](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/msi6.png?raw=true) |
+| ![Msi4](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/msi4.png?raw=true) | ![Msi5](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/msi5.png?raw=true) | ![Msi6](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/msi6.png?raw=true) | ![Msi7](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/msi7.png?raw=true) | ![Msi8](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/msi8.png?raw=true) | ![Msi9](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/msi9.png?raw=true) |
 
 | ROG | ROG | ROG |
 | ------------- | ------------- | ------------- |
@@ -19,7 +19,7 @@ Right click and save image as..
 | ------------- | ------------- | ------------- |
 | ![Razer1](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/razer1.png?raw=true) | ![Razer2](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/razer2.png?raw=true) | ![Razer3](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/razer3.png?raw=true) |
 | ![Razer4](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/razer4.png?raw=true) | ![Razer5](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/razer5.png?raw=true) | ![Razer6](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/razer6.png?raw=true) |
-| ![Razer Vice City](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/razer-vicecity.png?raw=true) |   |   |
+| ![Razer Vice City](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/razer-vicecity.png?raw=true) | ![Razer7](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/razer7.png?raw=true) | ![Razer8](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/razer8.png?raw=true) | ![Razer9](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/razer9.png?raw=true)
 
 | OpenRGB | OpenRGB | Thermaltake |
 | ------------- | ------------- | ------------- |
