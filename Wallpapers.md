@@ -13,7 +13,7 @@ Right click and save image as..
 | ROG | ROG | ROG |
 | ------------- | ------------- | ------------- |
 | ![Rog1](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/rog1.png?raw=true) | ![Rog2](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/rog2.png?raw=true) | ![Rog3](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/rog3.png?raw=true) |
-| ![Rog4](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/rog4.png?raw=true) | ![Rog5](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/rog5.png?raw=true) |   |
+| ![Rog4](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/rog4.png?raw=true) | ![Rog5](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/rog5.png?raw=true) | ![Rog6](https://github.com/qiangqiang101/OpenRGB-Wallpaper/blob/master/Wallpaper-Wallpaper/rog6.png) |
 
 | Razer | Razer | Razer |
 | ------------- | ------------- | ------------- |
